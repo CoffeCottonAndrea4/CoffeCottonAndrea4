@@ -1,0 +1,56 @@
+body {
+  background-color: #fdebd0;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 2rem;
+}
+
+.contenedor {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 200px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.tarjeta img {
+  width: 100%;
+  border-radius: 12px;
+  height: auto;
+}
+
+.tarjeta h3 {
+  margin: 1rem 0 0.5rem;
+  color: #5d4037;
+}
+
+.tarjeta p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+ .logo {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  background-color: #5b4033;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.7em;
+  line-height: 1.2;
+}
+

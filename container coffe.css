@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #d2e0d0;
+}
+
+
+header {
+  background-color: #d2e0d0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1OPX 20px;
+}
+
+ .logo {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: 50%;
+  background-color: #5b4033;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 1.1;
+}
+.nav a {
+  margin: 0 1em;
+  text-decoration: none;
+  color:#333;
+  font-weight: bold;
+}
+
+.login a {
+  background-color: #5b4033;
+  color: #faf9f9;
+  padding: 0.5em 1em;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background-image: url(https://images.pexels.com/photos/30773402/pexels-photo-30773402.jpeg?_gl=1*1tc5xq6*_ga*MTczMTU4OTAxNS4xNzUwMzU2NTkx*_ga_8JE65Q40S6*czE3NTI2ODA3NjUkbzckZzEkdDE3NTI2ODE0MTMkajYwJGwwJGgw); 
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  position: relative;
+}
+
+.overlay {
+  background-color: rgba(12, 12, 12, 0.4);
+  color: white;
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  padding: 1em;
+  max-width: 500px;
+}
+
+.welcome {
+  font-size: 0.9em;
+  color: #ffe;
+  margin-bottom: 0.5em;
+}
+
+h1 {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #faf9f9;
+  text-align: center;
+  style:"text-align: center;"
+   }
+
+
